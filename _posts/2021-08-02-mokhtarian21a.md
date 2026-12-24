@@ -5,7 +5,7 @@ abstract: Constraint-based methods are one of the main approaches for causal str
   a structure that is Markov equivalent to the causal graph of the system. On the
   other hand, they may require an exponentially large number of conditional independence
   (CI) tests in the number of variables of the system. In this paper, we propose a
-  novel recursive constraint- based method for causal structure learning that significantly
+  novel recursive constraint-based method for causal structure learning that significantly
   reduces the required number of CI tests compared to the existing literature. The
   proposed approach aims to use Markov boundary information to identify a specific
   variable that can be removed from the set of variables without affecting the statistical
